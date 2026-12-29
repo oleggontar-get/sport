@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <radialGradient id="g" cx="15%" cy="0%" r="90%">
+      <stop offset="0%" stop-color="#f0862b" stop-opacity=".22"/>
+      <stop offset="60%" stop-color="#f0862b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="320" fill="#0e1116"/>
+  <rect width="1280" height="320" fill="url(#g)"/>
+  <rect x="0" y="316" width="1280" height="4" fill="#f0862b"/>
+  <path d="M120 165c0-52 22-78 50-78s50 26 50 78" fill="none" stroke="#f0862b" stroke-width="26" stroke-linecap="round"/>
+  <circle cx="170" cy="208" r="76" fill="#f0862b"/>
+  <text x="170" y="226" font-size="48" font-weight="700" fill="#0e1116" text-anchor="middle">16</text>
+  <text x="300" y="150" font-size="54" font-weight="700" fill="#e6edf3">ГИРЯ 16 кг <tspan fill="#f0862b">×</tspan> ЖИРОСЖИГАНИЕ</text>
+  <text x="300" y="205" font-size="27" fill="#9aa7b4">12 недель · Минотавр · Медведь · EMOM · ходьба в горку</text>
+  <text x="300" y="252" font-size="21" fill="#f5b02b">♂ 32 года · 187 см · 125 кг · 4 тренировки в неделю</text>
+</svg>
