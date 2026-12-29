@@ -128,11 +128,19 @@ input:focus{outline:none;border-color:var(--accent)}
 .form-row{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}
 .form-row>div{flex:1;min-width:130px}
 footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted);font-size:13px}
+.video{position:relative;margin:12px 0;border-radius:10px;overflow:hidden;border:1px solid var(--border);background:#0a0d12;aspect-ratio:16/9;max-width:560px;cursor:pointer}
+.video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
+.vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transition:transform .15s;filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))}
+.video:hover .vplay{transform:scale(1.12)}
+.vlabel{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 8px;font-size:12.5px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;gap:8px;align-items:center;justify-content:space-between}
+.vlabel a{color:#ffd9b3;text-decoration:none;white-space:nowrap}
+.vlabel a:hover{text-decoration:underline}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .ex-order{counter-reset:ex}
 .ex-step{display:flex;gap:12px;margin:10px 0;align-items:flex-start}
 .ex-step .n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--panel2);border:1px solid var(--accent);color:var(--accent2);font-family:var(--mono);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:14px}
 @media print{
-  nav,.timer-controls,.presets,.phase-bar,.btn,.no-print{display:none!important}
+  nav,.timer-controls,.presets,.phase-bar,.btn,.no-print,.video{display:none!important}
   body{background:#fff;color:#000}
   section.tab,.phase{display:block!important}
   .card,details,.day,.stat,.spark-wrap{border-color:#bbb;background:#fff;break-inside:avoid}
@@ -377,6 +385,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
       <span class="tag">Полный: 10→1 · 275 повт.</span>
       <span class="tag">Цель: &lt; 35 мин</span>
     </div>
+    <div class="video" data-id="VtYfHtzlYq0" data-title="Комплекс «Минотавр»"></div>
     <h4>Трекер ступеней</h4>
     <div class="presets no-print" style="justify-content:flex-start">
       <button class="btn ghost ladder-mode active" data-mode="10">10→1</button>
@@ -401,6 +410,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
       </ol>
       <p>Это 1 серия. Выполнить 5–7 серий на руку, затем сменить руку. Отдых между сериями 75–120 с.</p>
       <div class="kv"><span class="tag">5–7 серий/руку</span><span class="tag">Отдых 90 с</span><span class="tag">Контроль корпуса</span></div>
+      <div class="video" data-id="G-6-M0vfSws" data-title="Комплекс «Медведь» с гирей"></div>
     </div>
     <div class="card">
       <span class="badge b-amber">Недели 9–12</span>
@@ -453,12 +463,13 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
 
 <section class="tab" id="tab-exercises">
   <h2>Библиотека упражнений</h2>
-  <p class="lead">Техника — приоритет №1. Первые две недели снимайте махи и тяги на видео сбоку: спина нейтральна, движение начинается с таза, а не с поясницы.</p>
+  <p class="lead">Техника — приоритет №1. Первые две недели снимайте махи и тяги на видео сбоку: спина нейтральна, движение начинается с таза, а не с поясницы. В каждом упражнении — видео-техника: клик по превью запускает ролик.</p>
 
   <details open>
     <summary>Русские махи двумя руками (swing)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Ягодицы · бёдра · кор</span><span class="tag">Главное жиросжигающее</span></div>
+      <div class="video" data-id="GVLnuY12nJY" data-title="Русские махи двумя руками"></div>
       <ul>
         <li>Стойка чуть шире плеч, гиря в 20–30 см перед собой</li>
         <li>Хиндж: таз назад, спина прямая, голени почти вертикальны — это не присед</li>
@@ -474,6 +485,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Становая тяга с гирей</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Задняя цепь</span><span class="tag">База для махов</span></div>
+      <div class="video" data-id="kEHtH9NFObg" data-title="Становая тяга с гирей"></div>
       <ul>
         <li>Гиря между стоп, стопы шире плеч, носки чуть наружу</li>
         <li>Таз назад и вниз, спина нейтральна, грудь раскрыта</li>
@@ -487,6 +499,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Румынская тяга</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Бицепс бедра · ягодицы</span><span class="tag">Ступень 5 «Минотавра»</span></div>
+      <div class="video" data-id="7JGBf7oVvy4" data-title="Румынская тяга с гирей"></div>
       <ul>
         <li>Колени мягкие и почти неподвижны, движение только в тазу</li>
         <li>Гиря скользит вдоль передней поверхности бёдер</li>
@@ -499,6 +512,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Гоблет-присед (goblet squat)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Квадрицепсы · ягодицы · кор</span></div>
+      <div class="video" data-id="5HlHpBGSvsU" data-title="Гоблет-присед"></div>
       <ul>
         <li>Гиря у груди за «рога», локти вниз</li>
         <li>Стопы шире плеч, носки развёрнуты на 20–30°</li>
@@ -512,6 +526,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Трастер (гоблет-вариант)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Всё тело</span><span class="tag">Ступень 1 «Минотавра»</span></div>
+      <div class="video" data-id="iwuGV09kD18" data-title="Трастеры с гирей"></div>
       <ul>
         <li>Гиря у груди двумя руками, полноценный присед</li>
         <li>Из нижней точки мощно встать и тем же импульсом выжать гирю вверх над головой</li>
@@ -526,6 +541,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Тяга сумо к подбородку (high pull)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Трапеции · дельты · ягодицы</span><span class="tag">Ступень 3 «Минотавра»</span></div>
+      <div class="video" data-id="sSvfAXm4sZY" data-title="Тяга сумо к подбородку"></div>
       <ul>
         <li>Широкая стойка, гиря между стоп</li>
         <li>Хиндж + хват, затем взрывное разгибание таза</li>
@@ -539,6 +555,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Тяга гири в наклоне одной рукой</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Широчайшие · ромбовидные</span><span class="tag">Ступень 4 «Минотавра»</span></div>
+      <div class="video" data-id="3zFUwd4i11s" data-title="Тяга гири в наклоне"></div>
       <ul>
         <li>Хиндж: корпус ~45°, спина прямая, свободная рука на бедре</li>
         <li>Тянуть к поясу, локоть вдоль корпуса, лопатку сводить к позвоночнику</li>
@@ -551,6 +568,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Взятие на грудь (clean)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Всё тело</span><span class="tag">База «Медведя»</span></div>
+      <div class="video" data-id="tZJeMey72Mc" data-title="Взятие гири на грудь"></div>
       <ul>
         <li>Старт как у маха, но гиря «оборачивается» вокруг предплечья, а не бьёт по нему</li>
         <li>В верхней точке локоть прижат к корпусу, гиря мягко ложится на предплечье и грудь</li>
@@ -564,6 +582,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Жим гири стоя одной рукой</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Дельты · трицепс · кор</span></div>
+      <div class="video" data-id="ypTH3k23uPk" data-title="Жим гири стоя"></div>
       <ul>
         <li>Старт: гиря у плеча, предплечье вертикально, локоть под гирей</li>
         <li>Пресс и ягодицы напряжены, рёбра «закрыты» — поясница не прогибается</li>
@@ -577,6 +596,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Гало вокруг головы (halo)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Плечи · грудной отдел · кор</span><span class="tag">Разминка</span></div>
+      <div class="video" data-id="Exrlq8bIaPE" data-title="Гало вокруг головы"></div>
       <ul>
         <li>Гиря дном вверх у груди, хват за рога</li>
         <li>Медленно обвести вокруг головы, гиря близко к затылку</li>
@@ -589,6 +609,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Отжимания на упорах</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Грудь · трицепс · кор</span><span class="tag">Упоры</span></div>
+      <div class="video" data-id="YzAWovSJLEA" data-title="Отжимания на упорах"></div>
       <ul>
         <li>Упоры на ширине плеч или чуть шире, тело — прямая линия от макушки до пяток</li>
         <li>Локти ~45° к корпусу, не в стороны</li>
@@ -602,6 +623,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Планка и боковая планка</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Кор</span></div>
+      <div class="video" data-id="PojkTilmbpI" data-title="Планка: техника и ошибки"></div>
       <ul>
         <li>Локти под плечами, ягодицы и пресс сжаты, поясница нейтральна</li>
         <li>Дыхание ровное, не задерживать</li>
@@ -614,6 +636,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Чемоданная прогулка (suitcase carry)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Хват · косые · трапеции</span></div>
+      <div class="video" data-id="IM0GZPG_R2c" data-title="Чемоданная прогулка"></div>
       <ul>
         <li>Гиря в одной опущенной руке, плечи строго горизонтальны</li>
         <li>Не наклоняться к гире и от неё — корпус как при ходьбе без веса</li>
@@ -626,6 +649,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Турецкий подъём (опционально, недели 9+)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Всё тело · стабильность</span><span class="tag">Продвинутый</span></div>
+      <div class="video" data-id="j_DLc6ksjHA" data-title="Турецкий подъём"></div>
       <ul>
         <li>Полный цикл: лёжа с гирей над плечом → сидя → выпад → стоя → и обратно</li>
         <li>Сначала отработать все шаги без веса или с обувью на кулаке, 2–3 недели</li>
@@ -638,6 +662,7 @@ footer{border-top:1px solid var(--border);padding:22px 0 40px;color:var(--muted)
     <summary>Рывок гири (опционально, недели 9+)</summary>
     <div class="det-body">
       <div class="kv"><span class="tag">Всё тело · взрывная сила</span><span class="tag">Продвинутый</span></div>
+      <div class="video" data-id="68jXKdr6YP4" data-title="Рывок гири: техника"></div>
       <ul>
         <li>Мах, который заканчивается гирей над головой: в верхней точке кисть «ныряет» в дужку</li>
         <li>Гиря не падает на предплечье — она обходит его и мягко фиксируется сверху</li>
@@ -907,6 +932,38 @@ $("ladderReset").addEventListener("click",function(){
   renderLadder();
 });
 renderLadder();
+
+document.querySelectorAll(".video").forEach(function(v){
+  var id=v.dataset.id,title=v.dataset.title||"Видео-техника";
+  var img=document.createElement("img");
+  img.src="https://i.ytimg.com/vi/"+id+"/hqdefault.jpg";
+  img.alt="Видео-техника: "+title;
+  img.loading="lazy";
+  img.onerror=function(){img.remove()};
+  v.appendChild(img);
+  var p=document.createElement("span");
+  p.className="vplay";
+  p.innerHTML='<svg viewBox="0 0 68 48" width="64" height="45" aria-hidden="true"><rect width="68" height="48" rx="12" fill="#f00" opacity=".92"/><path d="M27 14l20 10-20 10z" fill="#fff"/></svg>';
+  v.appendChild(p);
+  var l=document.createElement("span");
+  l.className="vlabel";
+  var t=document.createElement("span");
+  t.textContent=title;
+  var a=document.createElement("a");
+  a.href="https://youtu.be/"+id;a.target="_blank";a.rel="noopener";a.textContent="YouTube ↗";
+  l.appendChild(t);l.appendChild(a);
+  v.appendChild(l);
+  v.addEventListener("click",function(e){
+    if(e.target.closest("a")||v.querySelector("iframe"))return;
+    var f=document.createElement("iframe");
+    f.src="https://www.youtube-nocookie.com/embed/"+id+"?autoplay=1&rel=0";
+    f.title="Видео-техника: "+title;
+    f.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+    f.allowFullscreen=true;
+    v.textContent="";
+    v.appendChild(f);
+  });
+});
 
 var audioCtx=null,wakeLock=null;
 function beep(freq,dur){
